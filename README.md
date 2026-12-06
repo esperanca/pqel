@@ -19,3 +19,15 @@ Imagens de capas e autores pesquisadas e baixadas.
 ## Nota sobre direitos autorais
 
 As capas de livros são propriedade das respectivas editoras. Verifique os direitos antes de usar em projetos públicos.
+## Site Eleventy
+
+Os arquivos de cada livro estão em `src/livros/` em Markdown. Metadados ficam no cabeçalho e a primeira frase do corpo fornece a descrição curta. Para gerar o site:
+
+```sh
+npm ci
+npm run build
+```
+
+O resultado fica em `_site/`. Para executar localmente use `npm start`. Na Cloudflare Pages, configure `npm run build` como comando e `_site` como diretório de saída. O subdomínio pretendido é `pqel.danielsouza.com`.
+
+O catálogo, as fichas, a linha do tempo e as conexões têm alternativa em HTML para acesso sem JavaScript. A interface interativa continua disponível quando JavaScript está habilitado. A versão anterior permanece em `dist/` durante a migração; alterações do novo site devem ser feitas em `src/`.

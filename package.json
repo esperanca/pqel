@@ -1,0 +1,15 @@
+{
+  "name": "quelivrohein",
+  "version": "1.0.0",
+  "description": "Imagens de capas e autores pesquisadas e baixadas.",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}
