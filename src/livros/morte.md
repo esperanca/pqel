@@ -25,6 +25,6 @@
 
 Uma médica paliativista propõe conversas francas sobre o fim da vida e o cuidado.
 
-Destaca a linguagem acessível e a importância da obra para quem cuida de pessoas no fim da vida.
+“O texto é construído em linguagem simples e apresenta ritmo de uma conversa. A proposta do texto é desbravar o território do fim da vida.”
 
 Juliana Alvares Duarte Bonini Campos · pesquisadora em saúde · [Ciência & Saúde Coletiva](https://www.scielo.br/j/csc/a/cP6tQ5KzBVKdgjBYwxZJxGN/?lang=pt)
