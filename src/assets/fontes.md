@@ -1,4 +1,7 @@
-# Fontes e licenças
+---
+layout: page.njk
+title: Fontes e licenças
+---
 
 - `autores/itamar-vieira-junior.jpg` — Itamar Vieira Junior — Itamar Vieira Jr in Caetité 2026 — André Koehne — CC BY-SA 4.0 — HTTP 200, 812691 bytes
 - `autores/dan-brown.jpg` — Dan Brown — Dan Brown November 2015 — Web Summit — CC BY 2.0 — HTTP 200, 131648 bytes
