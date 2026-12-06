@@ -89,7 +89,7 @@ nav a{font-size:.88rem}
 .time-item:focus-visible{outline:3px solid currentColor;outline-offset:5px}
 @media(max-width:600px){.timeline-chart{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1rem}}
 .site-footer{grid-template-columns:repeat(3,minmax(0,1fr))}
-.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.footer-bottom{display:flex;align-items:center;justify-content:flex-end;gap:1.5rem;flex-wrap:wrap}
 .footer-top{display:inline-flex;align-items:center;gap:.5rem;grid-area:auto;text-decoration:none}
 .footer-top:hover{text-decoration:underline}
 .footer-top svg{width:1.1rem;height:1.1rem;flex:none}
@@ -166,3 +166,52 @@ nav a{font-size:.88rem}
 .cc-icon{display:inline-grid;place-items:center;width:1.35rem;height:1.35rem;border:1.5px solid currentColor;border-radius:50%;font-size:.65rem;font-weight:700;line-height:1}
 :root[data-font="dm-sans"],:root[data-font="dm-sans"] body{font-family:'DM Sans',sans-serif}
 :root[data-font="google-sans"],:root[data-font="google-sans"] body{font-family:'Google Sans Flex',sans-serif}
+
+/* Footer layout: three balanced columns, then utility and licensing rows. */
+.site-footer{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-areas:
+    "about resources remix"
+    "return return return"
+    "license license license";
+  column-gap:clamp(2rem,4vw,4rem);
+  row-gap:clamp(2rem,4vw,3rem);
+  align-items:start;
+}
+.site-footer .footer-about{grid-area:about;min-width:0;min-height:11rem;display:flex;flex-direction:column;margin-top:0}
+.site-footer .footer-resources{grid-area:resources;min-width:0;min-height:11rem;display:flex;flex-direction:column}
+.site-footer .prompt-block{grid-area:remix;min-width:0;min-height:11rem;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}
+.site-footer .footer-about-link{margin-top:auto}
+.site-footer .footer-actions{margin-top:1rem}
+.site-footer .prompt-block .copy-prompt{margin-top:0}
+.site-footer .footer-bottom{grid-area:return;border-top:1px solid var(--rule);padding-top:1.25rem;display:flex;justify-content:flex-end;align-items:center}
+.site-footer .footer-license{grid-area:license}
+@media(max-width:760px){
+  .site-footer{
+    grid-template-columns:1fr;
+    grid-template-areas:"about" "resources" "remix" "legal";
+    row-gap:2rem;
+  }
+  .site-footer .footer-about,.site-footer .footer-resources,.site-footer .prompt-block{min-height:0}
+  .site-footer .footer-legal{flex-direction:column;align-items:stretch;gap:1rem}
+  .site-footer .footer-bottom{justify-content:flex-end;align-self:flex-end}
+}
+
+.site-footer{
+  grid-template-areas:
+    "about resources remix"
+    "return return return"
+    "legal legal legal";
+}
+.site-footer .footer-legal{
+  grid-area:legal;
+  display:block;
+  gap:2rem;
+  border-top:1px solid var(--rule);
+  padding-top:1.25rem;
+}
+.site-footer .footer-license{grid-area:auto}
+.site-footer .footer-bottom{grid-area:return;border-top:0;padding-top:0;display:flex;justify-content:flex-end;align-items:center}
+@media(max-width:760px){
+  .site-footer{grid-template-areas:"about" "resources" "remix" "return" "legal"}
+}
