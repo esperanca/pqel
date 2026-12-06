@@ -14,7 +14,7 @@ title: Fontes e licenças
 - `capas/eu-robo.jpg` — Capa — Skoob (editora/direitos reservados; uso apenas de pesquisa) — HTTP 200, 27429 bytes
 - `capas/o-peso-do-passaro-morto.jpg` — Capa — Skoob (editora/direitos reservados; uso apenas de pesquisa) — HTTP 200, 41757 bytes
 
-Capas: direitos reservados das editoras. Uso restrito a pesquisa interna.
+Capas: direitos reservados das editoras. Uso restrito à pesquisa.
 
 - `capas/goosebumps-01-welcome-to-dead-house.jpg` — Welcome to Dead House (Goosebumps #1), 1ª edição — Wikipedia EN, uso justo (não reutilizável; só pesquisa interna) — HTTP 200, 102794 bytes
 - `capas/night-of-the-living-dummy.jpg` — Night of the Living Dummy (Goosebumps #7) — https://unobtainium13.com/wp-content/uploads/2020/10/night_of_the_living_dummy_28cover29.jpg — direitos reservados da editora; uso apenas de pesquisa — HTTP 200, 184067 bytes
@@ -24,8 +24,4 @@ Capas: direitos reservados das editoras. Uso restrito a pesquisa interna.
 Autores:
 - `autores/alfred-lansing.jpg` — Alfred Lansing — NÃO ENCONTRADO: não há fotografia pública disponível em fontes abertas (buscado em Wikipedia, Wikimedia Commons, site oficial alfredlansing.com, Open Library, BookBrowse, Hachette India e buscas na web)
 
-Capas: direitos reservados das editoras. Uso restrito a pesquisa interna.
-
-## Pesquisa complementar
-
-Os créditos e fontes dos arquivos incorporados estão em [créditos das imagens](/assets/pesquisa/creditos-das-imagens.csv) e [créditos dos retratos](/assets/pesquisa/creditos-retratos.csv). As descrições e referências estão em [descrições](/assets/pesquisa/descricoes/) e [referências](/assets/pesquisa/referencias/).
+Capas: direitos reservados das editoras. Uso restrito à pesquisa.
