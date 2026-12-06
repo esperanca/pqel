@@ -25,4 +25,4 @@ Capas: direitos reservados das editoras. Uso restrito a pesquisa interna.
 
 ## Pesquisa complementar
 
-Os créditos e fontes dos arquivos incorporados estão em [créditos das imagens](pesquisa/creditos-das-imagens.csv) e [créditos dos retratos](pesquisa/creditos-retratos.csv). As descrições e referências estão em [descrições](pesquisa/descricoes.md) e [referências](pesquisa/referencias.md).
+Os créditos e fontes dos arquivos incorporados estão em [créditos das imagens](/assets/pesquisa/creditos-das-imagens.csv) e [créditos dos retratos](/assets/pesquisa/creditos-retratos.csv). As descrições e referências estão em [descrições](/assets/pesquisa/descricoes/) e [referências](/assets/pesquisa/referencias/).
