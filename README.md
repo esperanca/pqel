@@ -1,4 +1,8 @@
-# Pesquisa Livros
+# PQEL
+
+Por que este livro é o registro de uma conversa entre pessoas apaixonadas por palavras e bons argumentos.
+
+## Pesquisa Livros
 
 Imagens de capas e autores pesquisadas e baixadas.
 
