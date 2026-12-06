@@ -1,6 +1,6 @@
 # Relatório — pesquisa complementar (PQEL)
 
-Data da consulta: 2026-12-06. Destino: `/Users/admin/Downloads/pesquisa-complementar/` (a pasta `/Users/danielsouza/projetos/quelivrohein` e a `dist/` não existem neste Mac; nada foi alterado em nenhum projeto).
+Data da consulta: 2026-12-06. Os resultados desta pesquisa foram incorporados a `src/assets/pesquisa/` e aos dados das fichas em `src/livros/`.
 
 Legenda: **[F]** fato consultado · **[C]** citação literal · **[S]** síntese própria.
 

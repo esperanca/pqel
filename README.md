@@ -1,37 +1,43 @@
 # PQEL
 
-Por que este livro é o registro de uma conversa entre pessoas apaixonadas por palavras e bons argumentos.
+Catálogo editorial de livros de ficção e não ficção. O site é uma curadoria que surgiu de um encontro sobre design e boas conversas.
 
-## Pesquisa Livros
+## Desenvolvimento local
 
-Imagens de capas e autores pesquisadas e baixadas.
-
-## Capas adicionadas
-
-| Livro | Arquivo | Fonte |
-|-------|---------|-------|
-| Night of the Living Dummy | `pesquisa-livros-2026-12-05/capas/night-of-the-living-dummy.jpg` | https://unobtainium13.com/wp-content/uploads/2020/10/night_of_the_living_dummy_28cover29.jpg |
-| A Morte É um Dia que Vale a Pena Viver | `pesquisa-livros-2026-12-05/capas/a-morte-e-um-dia-que-vale-a-pena-viver.jpg` | https://covers.openlibrary.org/b/id/10846172-L.jpg (ISBN 978-8543107202, Editora Sextante, Ana Claudia Quintana Arantes) |
-| A Alma da Liderança | `pesquisa-livros-2026-12-05/capas/a-alma-da-lideranca.jpg` | https://covers.openlibrary.org/b/id/10808482-L.jpg (ISBN 978-8532526809, Editora Rocco, Deepak Chopra) |
-
-## Autores
-
-| Autor | Arquivo | Fonte |
-|-------|---------|-------|
-| Alfred Lansing | — | Não encontrado: não há fotografia pública disponível em fontes abertas (buscado em Wikipedia, Wikimedia Commons, site oficial alfredlansing.com, Open Library, BookBrowse, Hachette India e buscas na web) |
-
-## Nota sobre direitos autorais
-
-As capas de livros são propriedade das respectivas editoras. Verifique os direitos antes de usar em projetos públicos.
-## Site Eleventy
-
-Os arquivos de cada livro estão em `src/livros/` em Markdown. Metadados ficam no cabeçalho e a primeira frase do corpo fornece a descrição curta. Para gerar o site:
+Requer Node.js 18 ou mais recente.
 
 ```sh
 npm ci
 npm run build
+npm start
 ```
 
-O resultado fica em `_site/`. Para executar localmente use `npm start`. Na Cloudflare Pages, configure `npm run build` como comando e `_site` como diretório de saída. O subdomínio pretendido é `pqel.danielsouza.com`.
+`npm run build` gera o site estático em `_site/`. `npm start` inicia o servidor local do Eleventy com recarregamento automático.
 
-O catálogo, as fichas, a linha do tempo e as conexões têm alternativa em HTML para acesso sem JavaScript. A interface interativa continua disponível quando JavaScript está habilitado. A versão anterior permanece em `dist/` durante a migração; alterações do novo site devem ser feitas em `src/`.
+## Onde editar
+
+- `src/livros/*.md`: uma ficha por livro; altere metadados e texto diretamente em Markdown.
+- `src/index.njk` e `src/_includes/`: estrutura das páginas.
+- `src/styles.css`: estilos e responsividade.
+- `src/app.js`, `src/prompt.js` e `src/research-data.js`: comportamento interativo e dados editoriais.
+- `src/assets/`: capas, retratos e créditos exibidos pelo site.
+- `.eleventy.js`: configuração da geração e cópia dos arquivos estáticos.
+
+O diretório `_site/` é gerado e não deve ser editado manualmente. O repositório não versiona builds antigos nem pastas de importação.
+
+## Publicação
+
+Na Cloudflare Pages, use:
+
+- comando de build: `npm run build`
+- diretório de saída: `_site`
+
+O subdomínio planejado é `pqel.danielsouza.com`.
+
+## Acessibilidade e degradação
+
+O catálogo e as fichas têm conteúdo HTML legível sem JavaScript. Com JavaScript habilitado, entram as conexões entre livros, filtros, controles de leitura e cópia de prompts. O layout é responsivo e os controles mantêm foco visível e rótulos acessíveis.
+
+## Créditos e licença
+
+Os créditos e as fontes das imagens estão em [`src/assets/fontes.md`](src/assets/fontes.md) e nos arquivos CSV em [`src/assets/pesquisa/`](src/assets/pesquisa/). O conteúdo original do PQEL é oferecido sob CC BY 4.0, conforme a página [Sobre este site](src/sobre.html). Capas, retratos, citações e demais materiais de terceiros não fazem parte dessa licença e seguem os direitos e as condições de seus respectivos titulares.

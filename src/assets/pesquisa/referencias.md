@@ -226,7 +226,7 @@ Obra original: *The Soul of Leadership: Unlocking Your Potential for Greatness* 
 ## Lacunas
 
 - **Alfred Lansing:** sem retrato identificável. Wikimedia Commons (sem categoria nem arquivo), Wikidata (sem imagem), Wikipedia EN/FR (sem foto), editoras (Hachette, Sextante) sem foto de autor. Duas imagens encontradas (LibraryThing; historicnavalfiction.com), que são a mesma foto de um homem de bigode com aparência de época anterior a 1921 (Lansing nasceu em 1921), sem atribuição. Não baixei. Arquivo `autores/alfred-lansing.jpg` não criado.
-- **Mia Couto:** não localizei o retrato "já existente no projeto". Nenhum arquivo de retrato dele está em `pesquisa-livros-2026-12-05/` nem em `pesquisa-complementar/`; só aparece como endossante em `descricoes.md`. Commons tem candidatos (File:Mia Couto.jpg, File:Mia Couto (cropped).jpg), não baixados nem validados.
+- **Mia Couto:** não localizei o retrato "já existente no projeto". Não há arquivo de retrato dele no projeto; só aparece como endossante em `descricoes.md`. Commons tem candidatos (File:Mia Couto.jpg, File:Mia Couto (cropped).jpg), não baixados nem validados.
 - **Retratos sem foto documental encontrada:** Jim Clifton, George Zimmer, Caroline Alexander, Peter Campbell, Emma De Vita, Frederic e Mary Ann Brussat, Amy A. Cowan, Timothy Aubry, Jorio Dauster.
 - **Essencialismo:** sem crítica independente de especialista com credenciais verificadas. Os itens são endossos e o blog de Ferriss.
 - **Night of the Living Dummy:** nenhum comentário de personalidade sobre o livro. A cobertura é de personagem (Slappy), série e resenha independente.

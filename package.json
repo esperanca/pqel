@@ -1,13 +1,13 @@
 {
   "name": "quelivrohein",
   "version": "1.0.0",
-  "description": "Imagens de capas e autores pesquisadas e baixadas.",
+  "description": "Catálogo editorial PQEL, gerado com Eleventy a partir de fichas em Markdown.",
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["livros", "curadoria", "eleventy", "literatura"],
+  "author": "PQEL",
   "type": "commonjs",
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8"
