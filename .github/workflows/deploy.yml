@@ -1,13 +1,17 @@
 name: Deploy to Cloudflare Pages
 
 on:
+  push:
+    branches: [main]
   pull_request:
     branches: [main]
     types: [closed]
 
 jobs:
   deploy:
-    if: github.event.pull_request.merged == true
+    if: |
+      (github.event_name == 'pull_request' && github.event.pull_request.merged == true) ||
+      (github.event_name == 'push' && github.actor == 'esperanca')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
