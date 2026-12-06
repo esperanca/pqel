@@ -6,10 +6,16 @@
     "build": "eleventy",
     "start": "eleventy --serve"
   },
-  "keywords": ["livros", "curadoria", "eleventy", "literatura"],
+  "keywords": [
+    "livros",
+    "curadoria",
+    "eleventy",
+    "literatura"
+  ],
   "author": "PQEL",
   "type": "commonjs",
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8"
+    "@11ty/eleventy": "^3.1.8",
+    "wrangler": "^4.171.0"
   }
 }
