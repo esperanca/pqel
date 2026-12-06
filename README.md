@@ -1,6 +1,6 @@
 # PQEL
 
-Catálogo editorial de livros de ficção e não ficção. O site é uma curadoria que surgiu de um encontro sobre design e boas conversas.
+Coleção editorial de livros de ficção e não ficção que surgiu em um encontro sobre design conversacional.
 
 ## Desenvolvimento local
 
