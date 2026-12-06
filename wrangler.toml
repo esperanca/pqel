@@ -1,0 +1,10 @@
+name = "pqel"
+compatibility_date = "2024-01-01"
+
+[env.production]
+
+[pages_build_config]
+build_command = "npm run build"
+destination_dir = "_site"
+root_dir = "."
+web_analytics_token = ""
