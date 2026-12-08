@@ -61,4 +61,4 @@ Legenda: **[F]** fato consultado · **[C]** citação literal · **[S]** síntes
 4. Localizar ou baixar o retrato de Mia Couto citado como já existente.
 5. Verificar identidade visual de Tim Ferriss e Adam Grant (identificação pela legenda do Commons).
 6. Autorização do responsável para capas e retratos com licença restrita.
-7. Confirmar a lista de 11 livros: a pesquisa usou Torto Arado, Oração, Peso do Pássaro Morto, Delicada Coleção, A Morte, Essencialismo, Apanhador, Inferno, Endurance, Night of the Living Dummy e Eu, Robô; A Alma da Liderança e Welcome to Dead House foram tratados como extras.
+7. A coleção publicada agora tem 12 livros. A pesquisa de resenhas original usou Torto Arado, Oração, Peso do Pássaro Morto, Delicada Coleção, A Morte, Essencialismo, Apanhador, Inferno, Endurance, Night of the Living Dummy e Eu, Robô; A Alma da Liderança e Welcome to Dead House foram tratados como extras.

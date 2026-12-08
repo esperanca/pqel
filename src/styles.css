@@ -16,12 +16,18 @@ html,body{font-family:'IBM Plex Sans',sans-serif}.topbar,.book,dialog{background
 :root[data-theme="ink"]{--surface:#151719;--text:#f5f5ef;--inverse:#ebebe4;--inverse-text:#151719;--rule:#777;--surface-hover:#292d2f}
 :root[data-theme="forest"]{--surface:#eef3ec;--text:#102c22;--inverse:#19392b;--inverse-text:#f4f8f1;--rule:#789182;--surface-hover:#d9e7d9}
 :root[data-theme="wine"]{--surface:#fcf2ee;--text:#421d27;--inverse:#532532;--inverse-text:#fff4f0;--rule:#a7888a;--surface-hover:#f2e1df}
+:root[data-theme="solar"]{--surface:#fff1e6;--text:#5f1831;--inverse:#d53b28;--inverse-text:#fffaf5;--rule:#d9856d;--surface-hover:#ffd9bf}
+:root[data-theme="cobalt"]{--surface:#edf4ff;--text:#152a68;--inverse:#1f45b5;--inverse-text:#ffffff;--rule:#7895dc;--surface-hover:#d9e7ff}
 html,body{background:var(--surface);color:var(--text)}.topbar,.book,.review-panel,dialog{background:var(--surface);color:var(--text)}.topbar{border-color:var(--text)}.book-grid,.comparison{background:var(--text);border-color:var(--text)}.book:hover,.book:focus-visible{background:var(--surface-hover)}.black,.button.dark{background:var(--inverse);color:var(--inverse-text)}.button.light{background:var(--inverse-text);color:var(--inverse)}.utilities button,.exports button{border-color:var(--text);color:var(--text)}.section{border-color:var(--text)}.theme-menu{position:absolute;right:0;top:calc(100% + .5rem);min-width:12rem;padding:.5rem;background:var(--surface);color:var(--text);border:1px solid;box-shadow:0 8px 24px #0002;z-index:10}.themes{position:relative}.themes summary{cursor:pointer;min-height:2.75rem;display:flex;align-items:center;gap:.5rem;border:1px solid;padding:.35rem .7rem;list-style:none}.themes summary::-webkit-details-marker{display:none}.theme-menu button{width:100%;display:flex;align-items:center;gap:.75rem;border:0;text-align:left;background:transparent}.theme-menu button[aria-pressed=true]::after{content:'✓';margin-left:auto}.swatch{width:1.4rem;height:1.4rem;border:1px solid currentColor;border-radius:50%;display:inline-block}.swatch.paper{background:#fff}.swatch.ink{background:#151719}.swatch.forest{background:#19392b}.swatch.wine{background:#532532}.font-label{display:flex;align-items:center;font-size:.8rem;white-space:nowrap}.hero{justify-content:center;gap:3rem}.hero-bottom{justify-content:flex-start}.analysis{display:grid;grid-template-columns:1fr 1fr;gap:3rem;padding:3rem 0}.analysis-pair{font-size:clamp(1.5rem,3vw,2.5rem);line-height:1.3}.analysis button{font:inherit;text-align:left;color:inherit;background:transparent;border:0;padding:0;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}.analysis>p:last-child{max-width:55ch;font-size:1.1rem;line-height:1.7}.connection-nav{display:flex;align-items:center;gap:1rem;justify-content:space-between;border-top:1px solid;padding-top:1rem}.connection-nav button{font:inherit;color:inherit;background:transparent;border:1px solid;padding:.75rem;cursor:pointer}.connection-nav button:disabled{opacity:.4;cursor:default}.time-item::before{display:none}.author-portrait,.portrait-placeholder{width:100%;aspect-ratio:3/4;object-fit:cover;filter:grayscale(1);margin-bottom:.75rem}.portrait-placeholder{display:grid!important;place-items:center;border:1px solid var(--rule);font-size:1.4rem!important}.time-item{align-self:start}.time-item span{margin-top:.4rem}.timeline-chart{border-color:var(--text)}.exports button span{font-weight:700;margin-right:.4rem}.section-head>h2:first-child{grid-column:2}@media(max-width:760px){.analysis{grid-template-columns:1fr;gap:1rem}.section-head>h2:first-child{grid-column:auto}.font-label{display:none}.topbar nav{order:3;width:100%}.utilities{flex-wrap:wrap}.theme-menu{right:0}}
 .review-panel{position:fixed;z-index:20;right:1rem;bottom:1rem;background:#fff;color:#000;border:2px solid;padding:1rem;width:min(30rem,calc(100% - 2rem));max-height:50vh;overflow:auto;box-shadow:0 4px 20px #0003}.review-panel[hidden]{display:none}.review-panel p,.review-panel li{font-size:.85rem}.review-panel li{margin:.7rem 0}.review-panel button{font:inherit;padding:.5rem;cursor:pointer}.review-panel li button{margin-left:.5rem}.reviewing main :is(p,h1,h2,h3,a,button):hover{outline:2px dashed #000;outline-offset:3px;cursor:crosshair}
 .cover img{width:100%;height:100%;object-fit:contain}.cover:has(img){padding:0;background:#eee;display:block}.voices{border-top:1px solid;margin-top:2rem;padding-top:1rem}.voices blockquote{font-size:1.35rem;line-height:1.5;margin:1rem 0}.timeline#linha-do-tempo{padding-inline:0;border-bottom:0}
 
 /* Editorial typography: let Plex breathe at every scale. */
 :root{font-size:calc(18px * var(--size))}
+
+/* New palette swatches. */
+.swatch.solar{background:#d53b28}
+.swatch.cobalt{background:#1f45b5}
 body{line-height:1.6}
 .hero h1,.section h2,.dialog-title{letter-spacing:-.025em;line-height:1.08;text-wrap:balance;overflow-wrap:break-word}
 .hero h1{font-size:clamp(3rem,7vw,6rem);max-width:17ch}
@@ -166,6 +172,9 @@ nav a{font-size:.88rem}
 .cc-icon{display:inline-grid;place-items:center;width:1.35rem;height:1.35rem;border:1.5px solid currentColor;border-radius:50%;font-size:.65rem;font-weight:700;line-height:1}
 :root[data-font="dm-sans"],:root[data-font="dm-sans"] body{font-family:'DM Sans',sans-serif}
 :root[data-font="google-sans"],:root[data-font="google-sans"] body{font-family:'Google Sans Flex',sans-serif}
+@font-face{font-family:'OpenMono';src:url('assets/fonts/OpenMono-Regular.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'OpenMono';src:url('assets/fonts/OpenMono-Black.woff2') format('woff2');font-style:normal;font-weight:700 900;font-display:swap}
+:root[data-font="open-mono"],:root[data-font="open-mono"] body{font-family:'OpenMono',monospace}
 
 /* Footer layout: three balanced columns, then utility and licensing rows. */
 .site-footer{
@@ -214,4 +223,16 @@ nav a{font-size:.88rem}
 .site-footer .footer-bottom{grid-area:return;border-top:0;padding-top:0;display:flex;justify-content:flex-end;align-items:center}
 @media(max-width:760px){
   .site-footer{grid-template-areas:"about" "resources" "remix" "return" "legal"}
+}
+
+/* On phones, keep the catalogue as a two-column scan: auto-fit was
+   collapsing it to one oversized card below the 13rem threshold. */
+@media(max-width:760px){
+  .book-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .book{grid-row:auto;grid-template-rows:auto;min-height:0;align-content:start}
+  .book .cover{width:100%;aspect-ratio:2/3;margin-bottom:.9rem}
+  .book .cover img{object-fit:contain}
+}
+@media(max-width:340px){
+  .book-grid{grid-template-columns:1fr}
 }

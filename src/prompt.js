@@ -15,6 +15,7 @@ CATÁLOGO INICIAL
 - Ana — O Peso do Pássaro Morto, Aline Bei (2017)
 - Dani — Eu, Robô, Isaac Asimov (1950)
 - Simone — Oração para Desaparecer, Socorro Acioli (2023)
+- Nath — Um defeito de cor, Ana Maria Gonçalves (2006)
 
 Para remixar, substitua a lista acima por pessoas e livros da sua própria comunidade.
 

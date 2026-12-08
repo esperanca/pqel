@@ -20,8 +20,13 @@ Capas: direitos reservados das editoras. Uso restrito à pesquisa.
 - `capas/night-of-the-living-dummy.jpg` — Night of the Living Dummy (Goosebumps #7) — https://unobtainium13.com/wp-content/uploads/2020/10/night_of_the_living_dummy_28cover29.jpg — direitos reservados da editora; uso apenas de pesquisa — HTTP 200, 184067 bytes
 - `capas/a-morte-e-um-dia-que-vale-a-pena-viver.jpg` — A Morte É um Dia que Vale a Pena Viver, Ana Claudia Quintana Arantes, Editora Sextante (ISBN 978-8543107202) — https://covers.openlibrary.org/b/id/10846172-L.jpg — direitos reservados da editora; uso apenas de pesquisa — HTTP 200, 23158 bytes
 - `capas/a-alma-da-lideranca.jpg` — A Alma da Liderança, Deepak Chopra, Editora Rocco (ISBN 978-8532526809) — https://covers.openlibrary.org/b/id/10808482-L.jpg — direitos reservados da editora; uso apenas de pesquisa — HTTP 200, 63889 bytes
+- `capas/um-defeito-de-cor.jpg` — Um defeito de cor, Ana Maria Gonçalves, Editora Record (ISBN 978-8501071750) — https://www.record.com.br/products/um-defeito-de-cor/ — direitos reservados da editora; uso apenas de pesquisa — HTTP 200, 10150 bytes
 
 Autores:
+- `autores/ana-maria-goncalves.png` — Ana Maria Gonçalves — imagem fornecida pelo usuário — uso interno apenas; não faz parte da licença CC do conteúdo original
 - `autores/alfred-lansing.jpg` — Alfred Lansing — NÃO ENCONTRADO: não há fotografia pública disponível em fontes abertas (buscado em Wikipedia, Wikimedia Commons, site oficial alfredlansing.com, Open Library, BookBrowse, Hachette India e buscas na web)
+
+Tipografia:
+- `fonts/OpenMono-*.woff2` — OpenMono — Anomaly — SIL Open Font License 1.1 — https://openmono.com/
 
 Capas: direitos reservados das editoras. Uso restrito à pesquisa.

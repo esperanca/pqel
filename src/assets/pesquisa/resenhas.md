@@ -1,4 +1,4 @@
-# Resenhas de leitores (Skoob) — 11 livros
+# Resenhas de leitores (Skoob) — pesquisa dos 11 livros originais
 
 Coleta em 06/12/2026. Fonte: páginas de resenhas do Skoob (ordem "Recentes"). Só internos à pesquisa.
 
@@ -6,7 +6,7 @@ Coleta em 06/12/2026. Fonte: páginas de resenhas do Skoob (ordem "Recentes"). S
 
 - **O Peso do Pássaro Morto**: autora é **Aline Bei** (confirmado na página do Skoob, autora ID 23974), não Socorro Acioli.
 - **A Alma da Liderança** (Deepak Chopra?): não coletado. Uma busca no Skoob não achou o livro. Autoria não confirmada.
-- **Welcome to Dead House**: não coletado (fora das 11). O Skoob tem "Welcome to Dead House (Classic Goosebumps #13)" (ID 916525), com número de série diferente do original, que é o #1.
+- **Welcome to Dead House**: não coletado (fora da pesquisa original). O Skoob tem "Welcome to Dead House (Classic Goosebumps #13)" (ID 916525), com número de série diferente do original, que é o #1.
 - **Night of the Living Dummy**: título em português é "A Noite do Boneco Vivo" (Goodreads/Fandom). Não encontrado no Skoob.
 - **Inferno**: a única página do Skoob encontrada (ID 526452) não tem nenhuma resenha. Pode ser outra edição.
 
@@ -187,4 +187,4 @@ Coleta em 06/12/2026. Fonte: páginas de resenhas do Skoob (ordem "Recentes"). S
 - Sem crítica (1–2) após 30 resenhas: Torto Arado e A Morte é um Dia que Vale a Pena Viver.
 - Crítica só 1 encontrada: Oração, O Peso do Pássaro Morto, Uma Delicada Coleção de Ausências, Essencialismo, O Apanhador, Eu, Robô.
 - Sem nenhuma resenha coletada: Inferno (Skoob sem resenhas), Endurance (não encontrado), Night of the Living Dummy (não encontrado).
-- Não coletados: A Alma da Liderança (não achado no Skoob), Welcome to Dead House (fora das 11).
+- Não coletados: A Alma da Liderança (não achado no Skoob), Welcome to Dead House (fora da pesquisa original).
