@@ -78,13 +78,26 @@ const BookManager = (() => {
       : '';
 
     $('#dialog-content').innerHTML = `
-      <h2 id="dialog-title" class="dialog-title">${esc(book.title)}</h2>
-      <div class="book-metadata">
-        <p class="book-author">${esc(book.author)}</p>
-        <p class="book-facts">
-          <span>${book.year}</span>
-          <span>${esc(book.genre)}</span>
-        </p>
+      <div class="book-modal-header">
+        <div class="book-cover-modal">
+          <img src="/assets/capas/${esc(book.cover)}" alt="Capa de ${esc(book.title)}" class="book-cover-image">
+        </div>
+        <div class="book-info-modal">
+          <h2 id="dialog-title" class="dialog-title">${esc(book.title)}</h2>
+          <p class="book-author">${esc(book.author)}</p>
+          <p class="book-facts">
+            <span>${book.year}</span>
+            <span>${esc(book.genre)}</span>
+          </p>
+        </div>
+        ${book.portraitFile ? `
+        <div class="author-modal">
+          <a href="/livros/${book.id}/" class="author-link-modal" aria-label="Ir para ${esc(book.title)}">
+            <img src="/assets/autores/${esc(book.portraitFile)}" alt="${esc(book.author)}" class="author-image-modal">
+            <p class="author-name">${esc(book.author)}</p>
+          </a>
+        </div>
+        ` : ''}
       </div>
       <div class="book-intro">
         <p class="book-description">${esc(book.synopsis)}</p>

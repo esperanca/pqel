@@ -600,3 +600,76 @@ h1 {
     display: none;
   }
 }
+
+/* Modal book display */
+.book-modal-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  align-items: start;
+}
+
+.book-cover-modal {
+  max-width: 120px;
+}
+
+.book-cover-modal img {
+  width: 100%;
+  aspect-ratio: 2/3;
+  border: 1px solid var(--text);
+}
+
+.book-info-modal {
+  flex: 1;
+}
+
+.book-info-modal h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+}
+
+.book-info-modal .book-author {
+  margin: 0 0 0.75rem 0;
+  font-weight: 600;
+}
+
+.book-info-modal .book-facts {
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.author-modal {
+  text-align: center;
+}
+
+.author-link-modal {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.author-image-modal {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid var(--text);
+  filter: grayscale(1);
+  margin-bottom: 0.5rem;
+}
+
+.author-name {
+  font-size: 0.85rem;
+  margin: 0.5rem 0 0 0;
+}
+
+@media (max-width: 600px) {
+  .book-modal-header {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
