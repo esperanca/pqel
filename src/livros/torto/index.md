@@ -11,7 +11,7 @@ themes:
   - terra
   - memória
 color: "#a44724"
-synopsis: Duas irmãs narram uma vida atravessada pela terra, pela família e por silêncios.
+synopsis: Uma narrativa que toca questões de identidade, herança familiar e pertencimento através da história de duas irmãs.
 context: Romance brasileiro contemporâneo que dialoga com trabalho rural, herança e desigualdade.
 cover: torto-arado.jpg
 portraitFile: itamar-vieira-junior.jpg
