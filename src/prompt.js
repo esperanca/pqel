@@ -1,4 +1,4 @@
-const creationPrompt = `Crie uma publicação literária coletiva chamada PQEL, em português brasileiro. Pesquise, projete, implemente e teste uma experiência funcional: não entregue apenas um conceito ou wireframe.
+const creationPrompt = `Crie uma publicação literária coletiva chamada "Por que este livro?", em português brasileiro. Pesquise, projete, implemente e teste uma experiência funcional: não entregue apenas um conceito ou wireframe.
 
 IDEIA
 Reúna livros indicados por pessoas e use cada escolha como ponto de partida para conhecer obras, autores, opiniões humanas e conexões inesperadas. A experiência deve parecer uma publicação cultural, não uma loja ou um painel corporativo. Princípio: menos interface, mais literatura.
