@@ -473,10 +473,11 @@ h1 {
   gap: 1rem;
 }
 
-/* Seção de Tags/Temas */
+/* Seção de Tags/Temas - Logo após header */
 .book-tags-section {
   margin: 0;
-  padding: 2rem clamp(1.5rem, 4vw, 4rem);
+  padding: 1.5rem clamp(1.5rem, 4vw, 4rem);
+  border-bottom: 1px solid var(--text);
 }
 
 .book-tags-section .topic-tags {

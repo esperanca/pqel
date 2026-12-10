@@ -33,6 +33,17 @@ layout: base
     {% endif %}
   </header>
 
+  <!-- Temas (Tags) - Logo após header -->
+  {% if themes %}
+  <section class="book-tags-section">
+    <ul class="topic-tags" aria-label="Temas do livro">
+      {% for theme in themes %}
+      <li>{{ theme }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   <!-- Descrição (Sinopse) -->
   <section class="book-intro">
     <p class="book-description">{{ synopsis }}</p>
@@ -43,17 +54,6 @@ layout: base
     <h2>Contexto</h2>
     <p>{{ context }}</p>
   </section>
-
-  <!-- Temas (Tags) -->
-  {% if themes %}
-  <section class="book-tags-section">
-    <ul class="topic-tags" aria-label="Temas do livro">
-      {% for theme in themes %}
-      <li>{{ theme }}</li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
 
   <!-- Citação destaque (Quotes) -->
   {% if humanDescription %}
