@@ -476,8 +476,8 @@ h1 {
 /* Tags dentro do header */
 .book-tags-inline {
   grid-column: 1 / -1;
-  margin-top: 1rem;
-  padding-top: 1rem;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
 }
 
 .book-tags-inline .topic-tags {
