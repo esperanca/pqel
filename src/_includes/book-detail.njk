@@ -3,32 +3,31 @@ layout: base
 ---
 
 <article class="book-page">
-  <!-- Hero: Capa grande -->
-  {% if cover %}
-  <div class="book-hero">
-    <img src="/assets/capas/{{ cover }}" alt="Capa de {{ title }}" class="book-cover-hero">
-  </div>
-  {% endif %}
-
-  <header class="book-header-info">
-    <!-- Título + Autor + Foto lado a lado -->
-    <div class="book-title-section">
-      <div>
-        <h1>{{ title }}</h1>
-        <p class="book-author">{{ author }}</p>
-        <p class="book-meta">
-          <span>{{ year }}</span>
-          <span>{{ genre }}</span>
-        </p>
-      </div>
-
-      {% if portraitFile %}
-      <figure class="author-figure-inline">
-        <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image-inline">
-        <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
-      </figure>
+  <header class="book-header-grid">
+    <!-- Coluna 1: Capa -->
+    <div class="book-cover-col">
+      {% if cover %}
+      <img src="/assets/capas/{{ cover }}" alt="Capa de {{ title }}" class="book-cover-image">
       {% endif %}
     </div>
+
+    <!-- Coluna 2: Título + Autor + Metadados -->
+    <div class="book-info-col">
+      <h1>{{ title }}</h1>
+      <p class="book-author">{{ author }}</p>
+      <p class="book-meta">
+        <span>{{ year }}</span>
+        <span>{{ genre }}</span>
+      </p>
+    </div>
+
+    <!-- Coluna 3: Foto do autor (maior) -->
+    {% if portraitFile %}
+    <figure class="author-figure-col">
+      <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image-col">
+      <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
+    </figure>
+    {% endif %}
   </header>
 
   <!-- Citação destaque (primeiro contato com o livro) -->
