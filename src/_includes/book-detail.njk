@@ -21,18 +21,27 @@ layout: base
       </p>
     </div>
 
-    <!-- Coluna 3: Foto do autor (maior) -->
+    <!-- Coluna 3: Foto do autor + Indicado por -->
     {% if portraitFile %}
-    <figure class="author-figure-col">
-      <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image-col">
-      <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
-    </figure>
+    <div class="author-col-wrapper">
+      <figure class="author-figure-col">
+        <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image-col">
+        <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
+      </figure>
+      <p class="book-indication-small">Indicado por <strong>{{ person }}</strong></p>
+    </div>
     {% endif %}
   </header>
 
   <!-- Descrição (Sinopse) -->
   <section class="book-intro">
     <p class="book-description">{{ synopsis }}</p>
+  </section>
+
+  <!-- Contexto -->
+  <section class="book-context">
+    <h2>Contexto</h2>
+    <p>{{ context }}</p>
   </section>
 
   <!-- Temas (Tags) -->
@@ -45,13 +54,6 @@ layout: base
     </ul>
   </section>
   {% endif %}
-
-  <!-- Contexto -->
-  <section class="book-context">
-    <h2>Contexto</h2>
-    <p>{{ context }}</p>
-    <p class="book-indication">Indicado por <strong>{{ person }}</strong> no dia 04/11</p>
-  </section>
 
   <!-- Citação destaque (Quotes) -->
   {% if humanDescription %}
