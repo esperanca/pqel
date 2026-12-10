@@ -243,7 +243,7 @@ nav a{font-size:.88rem}
   margin: 0 auto;
 }
 
-/* Header Grid 3 colunas: Capa | Info | Foto */
+/* Header Grid 3 colunas: Capa | Info | Foto + Tags embaixo */
 .book-header-grid {
   display: grid;
   grid-template-columns: auto 1fr auto;
@@ -252,7 +252,7 @@ nav a{font-size:.88rem}
   padding: 0 clamp(1.5rem, 4vw, 4rem);
   align-items: start;
   border-bottom: 1px solid var(--text);
-  padding-bottom: 3rem;
+  padding-bottom: 1.5rem;
 }
 
 /* Coluna 1: Capa */
@@ -473,13 +473,15 @@ h1 {
   gap: 1rem;
 }
 
-/* Seção de Tags/Temas - Alinhada à direita */
-.book-tags-section {
-  margin: 0;
-  padding: 0.75rem clamp(1.5rem, 4vw, 4rem) 0;
+/* Tags dentro do header */
+.book-tags-inline {
+  grid-column: 1 / -1;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--text);
 }
 
-.book-tags-section .topic-tags {
+.book-tags-inline .topic-tags {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -489,7 +491,7 @@ h1 {
   justify-content: flex-end;
 }
 
-.book-tags-section .topic-tags li {
+.book-tags-inline .topic-tags li {
   border: 1px solid var(--text);
   padding: 0.3rem 0.65rem;
   font-size: 0.85rem;

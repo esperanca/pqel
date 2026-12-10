@@ -31,18 +31,18 @@ layout: base
       <p class="book-indication-small">Indicado por <strong>{{ person }}</strong></p>
     </div>
     {% endif %}
-  </header>
 
-  <!-- Temas (Tags) - Logo após header -->
-  {% if themes %}
-  <section class="book-tags-section">
-    <ul class="topic-tags" aria-label="Temas do livro">
-      {% for theme in themes %}
-      <li>{{ theme }}</li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
+    <!-- Temas (Tags) - Dentro do header -->
+    {% if themes %}
+    <div class="book-tags-inline">
+      <ul class="topic-tags" aria-label="Temas do livro">
+        {% for theme in themes %}
+        <li>{{ theme }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  </header>
 
   <!-- Descrição (Sinopse) -->
   <section class="book-intro">
