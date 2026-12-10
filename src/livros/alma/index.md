@@ -5,7 +5,7 @@ title: A Alma da Liderança
 author: Deepak Chopra
 year: 2008
 genre: Não-ficção
-person: Gabo
+person: Fê
 themes:
   - liderança
   - espiritualidade

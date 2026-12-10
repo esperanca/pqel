@@ -5,7 +5,7 @@ title: Oração para Desaparecer
 author: Socorro Acioli
 year: 2022
 genre: Romance
-person: Julia
+person: Simone
 themes:
   - memória
   - ausência

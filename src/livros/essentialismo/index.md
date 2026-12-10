@@ -5,7 +5,7 @@ title: Essencialismo
 author: Greg McKeown
 year: 2014
 genre: Não-ficção
-person: Dani
+person: Shelck
 themes:
   - produtividade
   - minimalismo

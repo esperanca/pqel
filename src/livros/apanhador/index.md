@@ -5,7 +5,7 @@ title: O Apanhador no Campo de Centeio
 author: J.D. Salinger
 year: 1951
 genre: Romance
-person: Julia
+person: Suzy
 themes:
   - adolescência
   - identidade

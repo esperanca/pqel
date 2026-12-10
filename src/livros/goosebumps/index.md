@@ -5,7 +5,7 @@ title: "Goosebumps: Bem-vindo à Casa da Boneca Assombrada"
 author: R.L. Stine
 year: 1992
 genre: Ficção Infantil
-person: Julio
+person: Gabri
 themes:
   - mistério
   - medo

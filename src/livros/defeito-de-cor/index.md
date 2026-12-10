@@ -5,7 +5,7 @@ title: Um Defeito de Cor
 author: Ana Maria Gonçalves
 year: 2006
 genre: Romance
-person: Simone
+person: Nath
 themes:
   - escravidão
   - resistência
