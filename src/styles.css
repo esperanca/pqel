@@ -247,7 +247,7 @@ nav a{font-size:.88rem}
 .book-header {
   display: grid;
   grid-template-columns: auto 1fr;
-  gap: 2.5rem;
+  gap: 3rem;
   margin-bottom: 4rem;
 }
 
@@ -255,15 +255,15 @@ nav a{font-size:.88rem}
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 1.2rem;
+  gap: 1.5rem;
   position: sticky;
   top: 100px;
-  min-width: 140px;
+  min-width: 200px;
 }
 
 .book-cover-large {
   width: 100%;
-  max-width: 140px;
+  max-width: 200px;
   aspect-ratio: 2/3;
   object-fit: cover;
   border: 1px solid var(--text);
@@ -306,11 +306,12 @@ nav a{font-size:.88rem}
 .author-figure-inline {
   margin: 0;
   text-align: center;
-  width: 100px;
+  width: 120px;
 }
 
 .author-image-inline {
   width: 100%;
+  max-width: 120px;
   aspect-ratio: 1;
   object-fit: cover;
   filter: grayscale(1);
