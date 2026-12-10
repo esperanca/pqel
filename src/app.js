@@ -170,7 +170,7 @@ const TimelineManager = (() => {
     $('#timeline-chart').innerHTML = [...books]
       .sort((a, b) => a.year - b.year)
       .map((b) => `
-        <button class="time-item" data-book="${b.id}" aria-label="${esc(b.title)}, ${esc(b.author)}, ${b.year}. Abrir ficha.">
+        <a href="${b.url}" class="time-item" aria-label="${esc(b.title)}, ${esc(b.author)}, ${b.year}. Ir para página do livro.">
           <span class="timeline-year">${b.year}</span>
           ${portraits[b.id]
             ? `<img class="author-portrait" src="assets/autores/${portraits[b.id].file}" alt="" loading="lazy">`
@@ -178,7 +178,7 @@ const TimelineManager = (() => {
           }
           <span class="timeline-author">${esc(b.author)}</span>
           <strong>${esc(b.title)}</strong>
-        </button>
+        </a>
       `).join('');
   }
 
