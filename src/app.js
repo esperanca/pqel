@@ -437,13 +437,6 @@ const AudioManager = (() => {
 
 // ============ Event Handlers ============
 document.addEventListener('click', (event) => {
-  const bookButton = event.target.closest('[data-book]');
-  if (bookButton) {
-    const id = bookButton.dataset.book;
-    BookManager.openBook(id);
-    ResearchManager.enhanceBookDialog(id);
-  }
-
   if (event.target.matches('.close')) {
     $('#book-dialog').close();
   }
