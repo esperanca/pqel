@@ -298,6 +298,8 @@ nav a{font-size:.88rem}
 }
 
 .author-image-col {
+  object-fit: cover;
+  object-position: center top;
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
