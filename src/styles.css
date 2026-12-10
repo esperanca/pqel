@@ -459,10 +459,22 @@ h1 {
   gap: 1rem;
 }
 
+/* Seção de Tags/Temas */
+.book-tags-section {
+  margin: 0;
+  padding: 1.5rem clamp(1.5rem, 4vw, 4rem);
+  border-bottom: 1px solid var(--text);
+}
+
+.book-tags-section .topic-tags {
+  margin: 0;
+  padding: 0;
+}
+
 /* Featured quote destaque */
 .book-featured-quote {
-  margin: 3rem 0;
-  padding: 2rem;
+  margin: 0;
+  padding: 2rem clamp(1.5rem, 4vw, 4rem);
   background: var(--surface-hover);
   border-left: 4px solid var(--text);
 }
