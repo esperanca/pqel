@@ -11,8 +11,8 @@ themes:
   - ética
   - humanidade
 color: "#b83e36"
-synopsis: Primeira parte da Divina Comédia, escrita no século XIV, que narra a jornada de Dante através dos círculos do Inferno, guiado pelo poeta Virgílio. O inferno é estruturado em nove círculos de sofrimento onde pecadores são punidos conforme a gravidade de seus pecados, em uma alegoria espiritual que combina filosofia medieval, teologia cristã e reflexão pessoal sobre o significado da vida.
-context: Dante Alighieri foi exilado de Florença em 1302 por razões políticas, e durante esse exílio traumático concebeu a Divina Comédia, revolucionando a literatura ao usar italiano vernacular em vez do latim.
+synopsis: Thriller de ficção científica que segue Robert Langdon em uma jornada pela Europa em busca de respostas sobre uma conspiração global envolvendo a obra de Dante. O livro entrelaça arte história e tecnologia, explorando dilemas éticos sobre humanidade, sobrevivência e as consequências do progresso científico descontrolado.
+context: Dan Brown, autor americano, construiu sua carreira entrelaçando símbolos históricos, arte e conspiração em narrativas de ritmo frenético. Inferno reflete suas preocupações com questões éticas contemporâneas e o uso de referências culturais como chave para desvendar mistérios.
 cover: inferno-dan-brown.jpg
 portraitFile: dan-brown.jpg
 portraitCredit: "Web Summit · CC BY 2.0"
