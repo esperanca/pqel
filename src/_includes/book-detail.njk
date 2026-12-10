@@ -3,17 +3,14 @@ layout: base
 ---
 
 <article class="book-page">
-  <!-- Hero: Capa grande -->
-  {% if cover %}
-  <div class="book-hero">
-    <img src="/assets/capas/{{ cover }}" alt="Capa de {{ title }}" class="book-cover-hero">
-  </div>
-  {% endif %}
+  <header class="book-header-block">
+    <!-- Bloco esquerdo: Capa + Título + Autor + Metadados -->
+    <div class="book-cover-block">
+      {% if cover %}
+      <img src="/assets/capas/{{ cover }}" alt="Capa de {{ title }}" class="book-cover-large">
+      {% endif %}
 
-  <header class="book-header-info">
-    <!-- Título + Autor + Foto lado a lado -->
-    <div class="book-title-section">
-      <div>
+      <div class="book-info-block">
         <h1>{{ title }}</h1>
         <p class="book-author">{{ author }}</p>
         <p class="book-meta">
@@ -21,14 +18,15 @@ layout: base
           <span>{{ genre }}</span>
         </p>
       </div>
-
-      {% if portraitFile %}
-      <figure class="author-figure-inline">
-        <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image-inline">
-        <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
-      </figure>
-      {% endif %}
     </div>
+
+    <!-- Bloco direito: Foto do autor -->
+    {% if portraitFile %}
+    <figure class="author-figure-side">
+      <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image-side">
+      <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
+    </figure>
+    {% endif %}
   </header>
 
   <!-- Citação destaque (primeiro contato com o livro) -->
