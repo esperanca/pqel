@@ -11,7 +11,7 @@ themes:
   - ética
   - humanidade
 color: "#b83e36"
-synopsis: Uma aventura de Robert Langdon envolvendo a obra de Dante e segredos históricos.
+synopsis: Primeira parte da Divina Comédia, escrita no século XIV, que narra a jornada de Dante através dos círculos do Inferno, guiado pelo poeta Virgílio. O inferno é estruturado em nove círculos de sofrimento onde pecadores são punidos conforme a gravidade de seus pecados, em uma alegoria espiritual que combina filosofia medieval, teologia cristã e reflexão pessoal sobre o significado da vida.
 context: Thriller que entrelaça arte, história e dilemas contemporâneos.
 cover: inferno-dan-brown.jpg
 portraitFile: dan-brown.jpg

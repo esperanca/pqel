@@ -11,7 +11,7 @@ themes:
   - liderança
   - perseverança
 color: "#6b8f9f"
-synopsis: O relato épico da expedição do Shackleton na Antártida.
+synopsis: Narrativa épica que relata a expedição do navegador Ernest Shackleton à Antártida em 1914, quando seu navio, o Endurance, fica preso no gelo. Shackleton e sua tripulação enfrentam condições extremas de frio e privações, documentando a luta pela sobrevivência, liderança em circunstâncias adversas e o triunfo do espírito humano, tornando-se obra referência sobre exploração polar.
 context: Narrativa de coragem e decisão sob condições extremas.
 cover: endurance-lansing.jpg
 portraitFile: 

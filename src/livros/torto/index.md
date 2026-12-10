@@ -11,7 +11,7 @@ themes:
   - terra
   - memória
 color: "#a44724"
-synopsis: Uma narrativa que toca questões de identidade, herança familiar e pertencimento através da história de duas irmãs.
+synopsis: Romance brasileiro de 2019 que conta a história de duas irmãs, Bibiana e Belonísia, marcadas por um acidente de infância que ocorre em uma fazenda no sertão da Chapada Diamantina. As irmãs vivem em condições de trabalho escravo contemporâneo, enquanto a narrativa, permeada pela religião do Jarê (matriz africana), explora temas de solidariedade, luta pela libertação e redescoberta de sentido.
 context: Romance brasileiro contemporâneo que dialoga com trabalho rural, herança e desigualdade.
 cover: torto-arado.jpg
 portraitFile: itamar-vieira-junior.jpg

@@ -11,7 +11,7 @@ themes:
   - ética
   - humanidade
 color: "#a8a8a8"
-synopsis: Coletânea de contos sobre robôs e as Três Leis da Robótica.
+synopsis: Coletânea de contos de Isaac Asimov que apresenta as famosas "Três Leis da Robótica" que governam máquinas inteligentes. Os contos exploram paradoxos e dilemas éticos da coexistência entre humanos e robôs, combinando ficção científica com reflexões sobre lógica, moralidade e a natureza da consciência, influenciando gerações de escritores de ficção científica.
 context: Clássico de ficção científica que explora consequências de criações tecnológicas.
 cover: eu-robo.jpg
 portraitFile: isaac-asimov.jpg

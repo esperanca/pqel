@@ -11,7 +11,7 @@ themes:
   - minimalismo
   - decisão
 color: "#d4a574"
-synopsis: Um guia prático para focar no que realmente importa.
+synopsis: Livro de desenvolvimento pessoal e produtividade que propõe a disciplina de dizer "não" para muitas coisas a fim de poder dizer "sim" para o que realmente importa. McKeown apresenta uma filosofia de vida baseada em fazer menos, mas melhor, eliminando o supérfluo e focando no essencial em trabalho, relacionamentos e bem-estar pessoal.
 context: Obra sobre disciplina de escolha e foco em atividades essenciais.
 cover: essencialismo.jpg
 portraitFile: greg-mckeown.jpg

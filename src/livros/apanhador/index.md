@@ -11,7 +11,7 @@ themes:
   - identidade
   - alienação
 color: "#c94444"
-synopsis: A narrativa de Holden Caulfield sobre sua jornada em Nova York após ser expulso da escola.
+synopsis: Clássico da literatura americana publicado em 1951 que relata um fim de semana na vida de Holden Caulfield, adolescente de 17 anos de Nova Iorque que é expulso de sua escola. Durante sua jornada pela cidade, Holden reflete sobre alienação, superficialidade social e a perda da inocência, tornando-se ícone da rebeldia adolescente.
 context: Clássico americano que explora a voz autêntica de um adolescente em conflito.
 cover: o-apanhador-no-campo-de-centeio.jpg
 portraitFile: j-d-salinger.jpg

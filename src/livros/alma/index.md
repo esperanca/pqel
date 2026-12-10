@@ -11,7 +11,7 @@ themes:
   - espiritualidade
   - propósito
 color: "#8b7355"
-synopsis: Uma exploração da liderança através da perspectiva espiritual e humanista.
+synopsis: Obra de Deepak Chopra que aborda a importância do fator humano e da ética na liderança, propondo uma visão holística de como valores, propósito e qualidades emocionais e espirituais dos líderes são fundamentais para o sucesso sustentável. Enfatiza que organizações prósperas precisam ter alma, transparência e responsabilidade social.
 context: Obra que conecta liderança com autenticidade e propósito pessoal.
 cover: a-alma-da-lideranca.jpg
 portraitFile: deepak-chopra.jpg
