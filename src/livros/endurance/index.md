@@ -12,7 +12,7 @@ themes:
   - perseverança
 color: "#6b8f9f"
 synopsis: Narrativa épica que relata a expedição do navegador Ernest Shackleton à Antártida em 1914, quando seu navio, o Endurance, fica preso no gelo. Shackleton e sua tripulação enfrentam condições extremas de frio e privações, documentando a luta pela sobrevivência, liderança em circunstâncias adversas e o triunfo do espírito humano, tornando-se obra referência sobre exploração polar.
-context: Narrativa de coragem e decisão sob condições extremas.
+context: Alfred Lansing, jornalista americano, pesquisou por anos a expedição de Shackleton, entrevistando sobreviventes ainda vivos na década de 1950 e acessando diários íntimos para reconstruir cada detalhe do drama antártico.
 cover: endurance-lansing.jpg
 portraitFile: 
 portraitCredit: 

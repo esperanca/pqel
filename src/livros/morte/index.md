@@ -12,7 +12,7 @@ themes:
   - vida
 color: "#6d5b4f"
 synopsis: Obra de Ana Claudia Quintana Arantes que oferece reflexões profundas sobre morte, cuidado e qualidade de vida a partir de perspectiva médica e humanista. O livro examina a finitude como parte significativa da existência, proporcionando uma jornada introspectiva sobre como viver bem, cuidar com compaixão e encontrar significado na vida, especialmente diante das limitações humanas.
-context: Perspectiva médica e humanista sobre finitude e qualidade de vida.
+context: Ana Claudia Quintana Arantes mudou sua carreira de cuidados intensivos para cuidados paliativos, transformação que a levou a questionar como vivemos e morremos, e a escrever reflexões viscerais com pacientes terminais.
 cover: a-morte-e-um-dia-que-vale-a-pena-viver.jpg
 portraitFile: ana-claudia-quintana-arantes.jpg
 portraitCredit: "Behemoth-GC · CC0"

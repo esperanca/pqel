@@ -12,7 +12,7 @@ themes:
   - memória
 color: "#a44724"
 synopsis: Romance brasileiro de 2019 que conta a história de duas irmãs, Bibiana e Belonísia, marcadas por um acidente de infância que ocorre em uma fazenda no sertão da Chapada Diamantina. As irmãs vivem em condições de trabalho escravo contemporâneo, enquanto a narrativa, permeada pela religião do Jarê (matriz africana), explora temas de solidariedade, luta pela libertação e redescoberta de sentido.
-context: Romance brasileiro contemporâneo que dialoga com trabalho rural, herança e desigualdade.
+context: Itamar Vieira Junior, baiano nascido em 1979, trabalhou no INCRA com comunidades quilombolas, canalizando essa experiência em sua escrita que conquistou prêmios internacionais como Oceanos e Jabuti.
 cover: torto-arado.jpg
 portraitFile: itamar-vieira-junior.jpg
 portraitCredit: "André Koehne · CC BY-SA 4.0"

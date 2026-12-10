@@ -12,7 +12,7 @@ themes:
   - alienação
 color: "#c94444"
 synopsis: Clássico da literatura americana publicado em 1951 que relata um fim de semana na vida de Holden Caulfield, adolescente de 17 anos de Nova Iorque que é expulso de sua escola. Durante sua jornada pela cidade, Holden reflete sobre alienação, superficialidade social e a perda da inocência, tornando-se ícone da rebeldia adolescente.
-context: Clássico americano que explora a voz autêntica de um adolescente em conflito.
+context: J.D. Salinger serviu na Segunda Guerra Mundial e vivenciou combate traumático, que moldou sua visão de alienação geracional. Após publicação, recusou toda adaptação cinematográfica e se isolou da vida pública.
 cover: o-apanhador-no-campo-de-centeio.jpg
 portraitFile: j-d-salinger.jpg
 portraitCredit: "Lotte Jacobi · domínio público"

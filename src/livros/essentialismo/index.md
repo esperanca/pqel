@@ -12,7 +12,7 @@ themes:
   - decisão
 color: "#d4a574"
 synopsis: Livro de desenvolvimento pessoal e produtividade que propõe a disciplina de dizer "não" para muitas coisas a fim de poder dizer "sim" para o que realmente importa. McKeown apresenta uma filosofia de vida baseada em fazer menos, mas melhor, eliminando o supérfluo e focando no essencial em trabalho, relacionamentos e bem-estar pessoal.
-context: Obra sobre disciplina de escolha e foco em atividades essenciais.
+context: Greg McKeown, consultor britânico, desenvolveu essencialismo após perceber que executivos sacrificavam bem-estar por fazer "tudo". Seu framework tornou-se referência em produtividade executiva global.
 cover: essencialismo.jpg
 portraitFile: greg-mckeown.jpg
 portraitCredit: "Fonte não registrada"
