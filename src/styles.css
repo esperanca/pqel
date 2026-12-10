@@ -476,7 +476,7 @@ h1 {
 /* Seção de Tags/Temas - Alinhada à direita */
 .book-tags-section {
   margin: 0;
-  padding: 1.5rem clamp(1.5rem, 4vw, 4rem);
+  padding: 0.75rem clamp(1.5rem, 4vw, 4rem) 0;
 }
 
 .book-tags-section .topic-tags {
@@ -498,7 +498,7 @@ h1 {
 
 /* Featured quote destaque */
 .book-featured-quote {
-  margin: 0;
+  margin: 1.5rem 0 0;
   padding: 2rem clamp(1.5rem, 4vw, 4rem);
   background: var(--surface-hover);
   border-left: 4px solid var(--text);
