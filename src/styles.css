@@ -675,3 +675,8 @@ h1 {
     gap: 1rem;
   }
 }
+
+/* Remove underline from book links */
+.book {
+  text-decoration: none;
+}
