@@ -491,7 +491,7 @@ h1 {
 
 .book-tags-inline .topic-tags li {
   border: 1px solid var(--text);
-  padding: 0.3rem 0.65rem;
+  padding: 0.15rem 0.65rem;
   font-size: 0.85rem;
   line-height: 1.4;
 }
