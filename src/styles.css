@@ -599,35 +599,4 @@ h1 {
   .utilities > details {
     display: none;
   }
-
-  .utilities::after {
-    content: '⋮';
-    display: block;
-    width: 3rem;
-    height: 3rem;
-    display: grid;
-    place-items: center;
-    border: 1px solid var(--text);
-    font-size: 1.5rem;
-    cursor: pointer;
-  }
-
-  .utilities-menu {
-    position: absolute;
-    top: 3.5rem;
-    right: 1.25rem;
-    background: var(--surface);
-    border: 1px solid var(--text);
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    padding: 0.5rem;
-    z-index: 100;
-  }
-
-  .utilities-menu button,
-  .utilities-menu details {
-    width: 100%;
-    padding: 0.75rem;
-  }
 }
