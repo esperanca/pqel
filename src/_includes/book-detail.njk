@@ -8,22 +8,26 @@ layout: base
       {% if cover %}
       <img src="/assets/capas/{{ cover }}" alt="Capa de {{ title }}" class="book-cover-large">
       {% endif %}
-
-      {% if portraitFile %}
-      <figure class="author-figure">
-        <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image">
-        <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
-      </figure>
-      {% endif %}
     </div>
 
     <div class="book-info">
-      <h1>{{ title }}</h1>
-      <p class="book-author">{{ author }}</p>
-      <p class="book-meta">
-        <span>{{ year }}</span>
-        <span>{{ genre }}</span>
-      </p>
+      <div class="book-header-top">
+        <div>
+          <h1>{{ title }}</h1>
+          <p class="book-author">{{ author }}</p>
+          <p class="book-meta">
+            <span>{{ year }}</span>
+            <span>{{ genre }}</span>
+          </p>
+        </div>
+
+        {% if portraitFile %}
+        <figure class="author-figure-inline">
+          <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image-inline">
+          <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
+        </figure>
+        {% endif %}
+      </div>
 
       <div class="book-intro">
         <p class="book-description">{{ synopsis }}</p>
