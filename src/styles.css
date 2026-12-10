@@ -462,13 +462,24 @@ h1 {
 /* Seção de Tags/Temas */
 .book-tags-section {
   margin: 0;
-  padding: 1.5rem clamp(1.5rem, 4vw, 4rem);
+  padding: 0 clamp(1.5rem, 4vw, 4rem);
   border-bottom: 1px solid var(--text);
 }
 
 .book-tags-section .topic-tags {
-  margin: 0;
+  margin: 1rem 0;
   padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.book-tags-section .topic-tags li {
+  border: 1px solid var(--text);
+  padding: 0.3rem 0.65rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
 }
 
 /* Featured quote destaque */
