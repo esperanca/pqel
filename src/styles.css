@@ -477,7 +477,6 @@ h1 {
 .book-tags-inline {
   grid-column: 1 / -1;
   margin-top: 20px;
-  padding-top: 20px;
 }
 
 .book-tags-inline .topic-tags {
