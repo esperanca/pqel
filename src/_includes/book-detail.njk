@@ -24,7 +24,7 @@ layout: base
     <!-- Coluna 3: Foto do autor + Indicado por -->
     {% if portraitFile %}
     <div class="author-col-wrapper">
-      <a href="" class="author-link" aria-label="Voltar ao livro {{ title }}">
+      <a href="{{ page.url }}" class="author-link" aria-label="Voltar ao livro {{ title }}">
         <figure class="author-figure-col">
           <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image-col">
           <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>

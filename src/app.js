@@ -463,13 +463,6 @@ $$('button[data-font]').forEach((button) => {
   });
 });
 
-// ============ Author Link (stays on page) ============
-const authorLink = $('.author-link');
-if (authorLink) {
-  authorLink.addEventListener('click', (e) => {
-    e.preventDefault();
-  });
-}
 
 // ============ Application Initialization ============
 function initializeApp() {
