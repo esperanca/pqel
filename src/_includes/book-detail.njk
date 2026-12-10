@@ -24,10 +24,12 @@ layout: base
     <!-- Coluna 3: Foto do autor + Indicado por -->
     {% if portraitFile %}
     <div class="author-col-wrapper">
-      <figure class="author-figure-col">
-        <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image-col">
-        <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
-      </figure>
+      <a href="" class="author-link" aria-label="Voltar ao livro {{ title }}">
+        <figure class="author-figure-col">
+          <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image-col">
+          <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
+        </figure>
+      </a>
       <p class="book-indication-small">Indicado por <strong>{{ person }}</strong></p>
     </div>
     {% endif %}

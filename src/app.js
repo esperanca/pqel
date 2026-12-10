@@ -463,6 +463,46 @@ $$('button[data-font]').forEach((button) => {
   });
 });
 
+// ============ Author Link (stays on page) ============
+const authorLink = $('.author-link');
+if (authorLink) {
+  authorLink.addEventListener('click', (e) => {
+    e.preventDefault();
+  });
+}
+
+// ============ Mobile Utilities Menu ============
+function initializeMobileMenu() {
+  const utilities = $('.utilities');
+  if (!utilities) return;
+
+  if (window.innerWidth <= 600) {
+    const menu = document.createElement('div');
+    menu.className = 'utilities-menu';
+
+    const buttons = $$('.utilities > button:not(#sound-toggle)');
+    const details = $('.utilities > details');
+
+    buttons.forEach(btn => {
+      const clone = btn.cloneNode(true);
+      menu.appendChild(clone);
+    });
+
+    if (details) {
+      const clone = details.cloneNode(true);
+      menu.appendChild(clone);
+    }
+
+    utilities.appendChild(menu);
+
+    utilities.addEventListener('click', (e) => {
+      if (e.target.matches('.utilities::after') || e.target.closest('.utilities-menu')) {
+        menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+      }
+    });
+  }
+}
+
 // ============ Application Initialization ============
 function initializeApp() {
   BookManager.renderBooks();
@@ -472,6 +512,7 @@ function initializeApp() {
   ThemeManager.initializeFont();
   ThemeManager.initializeSizeControls();
   UIMenuHandler.initialize();
+  initializeMobileMenu();
   AudioManager.initialize();
 }
 
