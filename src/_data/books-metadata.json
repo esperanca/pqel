@@ -1,0 +1,161 @@
+{
+  "covers": {
+    "essentialismo": "essencialismo.jpg",
+    "apanhador": "o-apanhador-no-campo-de-centeio.jpg",
+    "inferno": "inferno-dan-brown.jpg",
+    "endurance": "endurance-lansing.jpg",
+    "torto": "torto-arado.jpg",
+    "goosebumps": "night-of-the-living-dummy.jpg",
+    "morte": "a-morte-e-um-dia-que-vale-a-pena-viver.jpg",
+    "alma": "a-alma-da-lideranca.jpg",
+    "peso": "o-peso-do-passaro-morto.jpg",
+    "robo": "eu-robo.jpg",
+    "oracao": "oracao-para-desaparecer.jpg",
+    "defeito": "um-defeito-de-cor.jpg"
+  },
+  "portraits": {
+    "essentialismo": {
+      "file": "greg-mckeown.jpg",
+      "credit": "Fonte não registrada"
+    },
+    "goosebumps": {
+      "file": "r-l-stine.jpg",
+      "credit": "Fonte não registrada"
+    },
+    "morte": {
+      "file": "ana-claudia-quintana-arantes.jpg",
+      "credit": "Behemoth-GC · CC0"
+    },
+    "peso": {
+      "file": "aline-bei.jpg",
+      "credit": "Mastrangelo Reino / Estadão"
+    },
+    "torto": {
+      "file": "itamar-vieira-junior.jpg",
+      "credit": "André Koehne · CC BY-SA 4.0"
+    },
+    "apanhador": {
+      "file": "j-d-salinger.jpg",
+      "credit": "Lotte Jacobi · domínio público"
+    },
+    "inferno": {
+      "file": "dan-brown.jpg",
+      "credit": "Web Summit · CC BY 2.0"
+    },
+    "alma": {
+      "file": "deepak-chopra.jpg",
+      "credit": "lifescript · CC BY 2.0"
+    },
+    "robo": {
+      "file": "isaac-asimov.jpg",
+      "credit": "Phillip Leonian · domínio público"
+    },
+    "oracao": {
+      "file": "socorro-acioli.jpg",
+      "credit": "Cromulo13 · CC BY-SA 3.0"
+    },
+    "defeito": {
+      "file": "ana-maria-goncalves.png",
+      "credit": "Foto fornecida pelo usuário"
+    }
+  },
+  "reviews": {
+    "essentialismo": [
+      {
+        "kind": "positiva",
+        "quote": "Todo mundo deveria ler este livro!",
+        "name": "Amanda Scopel",
+        "rating": "5",
+        "date": "01/11/2026",
+        "url": "https://www.skoob.com.br/pt/book/11822916/reviews?filter=recents",
+        "where": "lista de resenhas"
+      },
+      {
+        "kind": "crítica",
+        "quote": "dava pra ser só um artigo",
+        "name": "Natália Ranhel",
+        "rating": "2",
+        "date": "04/11/2026",
+        "url": "https://www.skoob.com.br/pt/book/11822916/reviews?filter=recents",
+        "where": "lista de resenhas"
+      }
+    ],
+    "torto": [
+      {
+        "kind": "positiva",
+        "quote": "O livro é rico. Muito, muito rico.",
+        "name": "Manuella Candelaria",
+        "rating": "5",
+        "date": "05/11/2026",
+        "url": "https://www.skoob.com.br/pt/book/11729645/reviews",
+        "where": "lista de resenhas"
+      }
+    ],
+    "apanhador": [
+      {
+        "kind": "positiva",
+        "quote": "a singularidade do livro, o ponto que o eternizou: a narrativa.",
+        "name": "Aline Memória",
+        "rating": "5",
+        "date": "27/01/2010",
+        "url": "https://www.skoob.com.br/pt/book/154",
+        "where": "página do livro"
+      }
+    ],
+    "morte": [
+      {
+        "kind": "positiva",
+        "quote": "a sensibilidade e a simplicidade com que os temas são abordados",
+        "name": "Pedro Pacífico (Bookster)",
+        "rating": "5",
+        "date": "16/11/2020",
+        "url": "https://www.skoob.com.br/pt/book/122316742",
+        "where": "página do livro"
+      }
+    ],
+    "endurance": [
+      {
+        "kind": "positiva",
+        "quote": "Escrita fluída e envolvente. Recomendo a leitura.",
+        "name": "Rosangela Max",
+        "rating": "4",
+        "date": "04/04/2023",
+        "url": "https://www.skoob.com.br/pt/book/404533",
+        "where": "página do livro"
+      }
+    ],
+    "alma": [
+      {
+        "kind": "positiva",
+        "quote": "destaca inúmeros exemplos e elementos fundamentais para os lideres",
+        "name": "Tiago Zulian",
+        "rating": "4,5",
+        "date": "20/12/2021",
+        "url": "https://www.skoob.com.br/pt/book/211575",
+        "where": "página do livro"
+      }
+    ],
+    "peso": [
+      {
+        "kind": "positiva",
+        "quote": "Eu gostei muito da fluidez da escrita da autora",
+        "name": "Aglys",
+        "rating": "5",
+        "date": "18/04/2025",
+        "url": "https://www.skoob.com.br/pt/book/122432996?title=o-peso-do-passaro-morto",
+        "where": "página do livro"
+      }
+    ],
+    "oracao": [
+      {
+        "kind": "positiva",
+        "quote": "Encantei-me pelas palavras de Socorro Acioli",
+        "name": "Isabela Pimentel",
+        "rating": "5",
+        "date": "29/12/2024",
+        "url": "https://www.skoob.com.br/pt/book/122527212?title=oracao-para-desaparecer",
+        "where": "página do livro"
+      }
+    ]
+  }
+}

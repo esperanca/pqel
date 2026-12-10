@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="paper" data-font="sans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if title %}{{ title }} – {% endif %}PQEL</title>
+  <meta name="description" content="{{ description or 'Uma coleção de livros de ficção e não ficção que surgiu em um encontro sobre design conversacional.' }}">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/catalog.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="wordmark">PQEL?</a>
+    <nav>
+      <a href="/#explorar">Explore</a>
+      <a href="/#conectar">Entenda</a>
+      <a href="/#historia">Revele</a>
+    </nav>
+    <div class="utilities">
+      <details class="themes">
+        <summary title="Temas"></summary>
+        <div class="theme-menu">
+          <button data-theme="paper" aria-label="Tema papel" title="Papel"></button>
+          <button data-theme="ink" aria-label="Tema tinta" title="Tinta"></button>
+          <button data-theme="forest" aria-label="Tema floresta" title="Floresta"></button>
+          <button data-theme="wine" aria-label="Tema vinho" title="Vinho"></button>
+          <button data-theme="solar" aria-label="Tema solar" title="Solar"></button>
+          <button data-theme="cobalt" aria-label="Tema cobalto" title="Cobalto"></button>
+        </div>
+      </details>
+      <button id="increase" title="Aumentar tamanho">A+</button>
+      <button id="decrease" title="Diminuir tamanho">A–</button>
+      <button data-font="sans" title="Fonte sem serifa">Aa</button>
+      <button id="sound-toggle" aria-pressed="true" title="Silenciar sons"></button>
+    </div>
+  </header>
+
+  <main>
+    {{ content | safe }}
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

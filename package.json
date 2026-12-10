@@ -1,18 +1,27 @@
 {
-  "name": "quelivrohein",
+  "name": "pqel",
   "version": "1.0.0",
-  "description": "Catálogo editorial PQEL, gerado com Eleventy a partir de fichas em Markdown.",
+  "description": "Catálogo editorial PQEL: coleção de livros com conexões temáticas, explorado através de UI responsiva com múltiplas visualizações.",
+  "homepage": "https://pqel.danielsouza.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielsouza/pqel"
+  },
   "scripts": {
     "build": "eleventy",
-    "start": "eleventy --serve"
+    "start": "eleventy --serve",
+    "dev": "eleventy --serve --incremental"
   },
   "keywords": [
     "livros",
     "curadoria",
     "eleventy",
-    "literatura"
+    "literatura",
+    "catálogo editorial",
+    "design conversacional"
   ],
-  "author": "PQEL",
+  "author": "Daniel Souza",
+  "license": "CC-BY-4.0",
   "type": "commonjs",
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",

@@ -1,0 +1,105 @@
+---
+layout: base
+---
+
+<article class="book-page">
+  <header class="book-header">
+    <div class="book-cover-section">
+      {% if cover %}
+      <img src="/assets/capas/{{ cover }}" alt="Capa de {{ title }}" class="book-cover-large">
+      {% endif %}
+
+      {% if portraitFile %}
+      <figure class="author-figure">
+        <img src="/assets/autores/{{ portraitFile }}" alt="{{ author }}" class="author-image">
+        <figcaption>{{ author }}<br><span class="credit">{{ portraitCredit }}</span></figcaption>
+      </figure>
+      {% endif %}
+    </div>
+
+    <div class="book-info">
+      <h1>{{ title }}</h1>
+      <p class="book-author">{{ author }}</p>
+      <p class="book-meta">
+        <span>{{ year }}</span>
+        <span>{{ genre }}</span>
+      </p>
+
+      <div class="book-intro">
+        <p class="book-description">{{ synopsis }}</p>
+
+        {% if themes %}
+        <ul class="topic-tags" aria-label="Temas do livro">
+          {% for theme in themes %}
+          <li>{{ theme }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+
+        {% if humanDescription %}
+        <blockquote class="book-quote">
+          "{{ humanDescription.quote }}"
+        </blockquote>
+        <p class="description-credit">
+          {{ humanDescription.credit.split(' · ')[0] }} ·
+          <a href="{{ humanDescription.url }}">{{ humanDescription.credit.split(' · ').slice(1).join(' · ') or 'Fonte' }}</a>
+        </p>
+        {% endif %}
+      </div>
+
+      <div class="book-context">
+        <h2>Contexto</h2>
+        <p>{{ context }}</p>
+        <p class="book-indication">Indicado por <strong>{{ person }}</strong> no dia 04/11</p>
+      </div>
+
+      {% if reviews %}
+      <section class="book-reviews">
+        <h2>Avaliações de leitores</h2>
+        <div class="reviews-list">
+          {% for review in reviews %}
+          <article class="review-entry">
+            <blockquote>"{{ review.quote }}"</blockquote>
+            <p>
+              <strong>{{ review.name }}</strong> · {{ review.rating }} estrelas · {{ review.date }}<br>
+              <a href="{{ review.url }}">Skoob · {{ review.where }}</a>
+            </p>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      {% if perspectives %}
+      <section class="book-perspectives">
+        <h2>Perspectivas de especialistas</h2>
+        <div class="perspectives-list">
+          {% for perspective in perspectives %}
+          <article class="perspective-entry">
+            {% if perspective.quote %}
+            <blockquote>"{{ perspective.quote }}"</blockquote>
+            {% else %}
+            <p class="perspective-summary">{{ perspective.summary }}</p>
+            {% endif %}
+            <p>
+              <strong>{{ perspective.name }}</strong> · {{ perspective.role }}<br>
+              <a href="{{ perspective.url }}">{{ perspective.source }}</a>
+            </p>
+            {% if perspective.portrait %}
+            <figure class="expert-portrait">
+              <img src="{{ perspective.portrait }}" alt="Retrato de {{ perspective.name }}" loading="lazy">
+              <figcaption><a href="{{ perspective.portraitSource }}">{{ perspective.portraitCredit }}</a></figcaption>
+            </figure>
+            {% endif %}
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+    </div>
+  </header>
+
+  <nav class="book-nav">
+    <a href="/#explorar" class="button dark">← Voltar ao catálogo</a>
+  </nav>
+</article>
