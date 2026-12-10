@@ -16,6 +16,7 @@ context: Clássico de suspense juvenil que combina horror suave com aventura.
 cover: night-of-the-living-dummy.jpg
 portraitFile: r-l-stine.jpg
 portraitCredit: "Fonte não registrada"
+reviews: []
 ---
 
 Uma aventura assustadora envolvendo uma casa misteriosa.

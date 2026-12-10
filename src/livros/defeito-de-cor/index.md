@@ -16,6 +16,7 @@ context: Romance que resgata histórias silenciadas da diáspora africana.
 cover: um-defeito-de-cor.jpg
 portraitFile: ana-maria-goncalves.png
 portraitCredit: "Foto fornecida pelo usuário"
+reviews: []
 ---
 
 Narrativa épica de uma mulher escravizada na Brasil colonial.
