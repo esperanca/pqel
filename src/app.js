@@ -48,10 +48,10 @@ const portraits = {
 const BookManager = (() => {
   function renderBooks(list = books) {
     $('#book-grid').innerHTML = list.map((b) => `
-      <button class="book" data-book="${b.id}">
-        <div class="cover${coverFiles[b.id] ? ' has-cover' : ''}" style="--cover:${b.color}">
-          ${coverFiles[b.id]
-            ? `<img src="assets/capas/${coverFiles[b.id]}" alt="Capa de ${b.title}" loading="lazy">`
+      <a href="${b.url}" class="book" data-book="${b.id}">
+        <div class="cover${b.cover ? ' has-cover' : ''}" style="--cover:${b.color}">
+          ${b.cover
+            ? `<img src="assets/capas/${b.cover}" alt="Capa de ${b.title}" loading="lazy">`
             : b.title
           }
         </div>
@@ -61,7 +61,7 @@ const BookManager = (() => {
         </div>
         <h3>${b.title}</h3>
         <p>${b.author}</p>
-      </button>
+      </a>
     `).join('');
   }
 

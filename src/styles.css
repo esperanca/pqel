@@ -236,3 +236,223 @@ nav a{font-size:.88rem}
 @media(max-width:340px){
   .book-grid{grid-template-columns:1fr}
 }
+
+/* Estilos para páginas individuais de livros */
+.book-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem clamp(1.5rem, 4vw, 4rem);
+}
+
+.book-header {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 4rem;
+  margin-bottom: 4rem;
+}
+
+.book-cover-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+  position: sticky;
+  top: 100px;
+}
+
+.book-cover-large {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  border: 1px solid var(--text);
+}
+
+.author-figure {
+  margin: 0;
+  text-align: left;
+  width: 100%;
+  max-width: 200px;
+}
+
+.author-image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  filter: grayscale(1);
+  border: 1px solid var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.author-figure figcaption {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.author-figure .credit {
+  opacity: 0.7;
+  font-size: 0.7rem;
+}
+
+.book-info h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0 0 1rem;
+}
+
+.book-author {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+
+.book-meta {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--text);
+}
+
+.book-context {
+  margin: 2rem 0;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--text);
+}
+
+.book-context h2 {
+  font-size: 1rem;
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.book-context p {
+  font-size: 1rem;
+  line-height: 1.65;
+  margin: 0.5rem 0;
+}
+
+.book-indication {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin-top: 1rem;
+}
+
+.book-reviews,
+.book-perspectives {
+  margin: 3rem 0;
+  padding-top: 2rem;
+  border-top: 1px solid var(--text);
+}
+
+.book-reviews h2,
+.book-perspectives h2 {
+  font-size: 1rem;
+  margin: 0 0 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.reviews-list,
+.perspectives-list {
+  display: grid;
+  gap: 2rem;
+}
+
+.review-entry,
+.perspective-entry {
+  padding: 1.5rem;
+  background: var(--surface-hover);
+  border-left: 3px solid var(--text);
+}
+
+.review-entry blockquote,
+.perspective-entry blockquote {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+  font-style: italic;
+}
+
+.review-entry p,
+.perspective-entry p {
+  font-size: 0.85rem;
+  margin: 0.5rem 0 0;
+  opacity: 0.85;
+}
+
+.perspective-entry .perspective-summary {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+
+.expert-portrait {
+  margin: 1rem 0 0;
+  width: min(8rem, 100%);
+}
+
+.expert-portrait img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  filter: grayscale(1);
+  border: 1px solid var(--text);
+}
+
+.expert-portrait figcaption {
+  font-size: 0.65rem;
+  margin-top: 0.35rem;
+  line-height: 1.4;
+}
+
+.book-nav {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--text);
+  display: flex;
+  gap: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .book-header {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .book-cover-section {
+    position: static;
+  }
+
+  .book-cover-large {
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 600px) {
+  .book-page {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .book-info h1 {
+    font-size: clamp(1.5rem, 7vw, 2.5rem);
+  }
+
+  .book-header {
+    gap: 1.5rem;
+  }
+
+  .book-cover-large {
+    max-width: 100%;
+  }
+
+  .review-entry,
+  .perspective-entry {
+    padding: 1rem;
+  }
+}

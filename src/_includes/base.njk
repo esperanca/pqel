@@ -5,6 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if title %}{{ title }} – {% endif %}PQEL</title>
   <meta name="description" content="{{ description or 'Uma coleção de livros de ficção e não ficção que surgiu em um encontro sobre design conversacional.' }}">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="{% if title %}{{ title }} – {% endif %}PQEL">
+  <meta property="og:description" content="{{ description or 'Uma coleção de livros de ficção e não ficção que surgiu em um encontro sobre design conversacional.' }}">
+  <meta property="og:site_name" content="PQEL">
+  <meta property="og:url" content="https://pqel.danielsouza.com{{ page.url }}">
+  <meta property="og:type" content="{% if title %}article{% else %}website{% endif %}">
+  {% if cover %}<meta property="og:image" content="https://pqel.danielsouza.com/assets/capas/{{ cover }}">
+  <meta property="og:image:width" content="300">
+  <meta property="og:image:height" content="450">{% endif %}
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="{% if cover %}summary_large_image{% else %}summary{% endif %}">
+  <meta name="twitter:title" content="{% if title %}{{ title }} – {% endif %}PQEL">
+  <meta name="twitter:description" content="{{ description or 'Uma coleção de livros de ficção e não ficção que surgiu em um encontro sobre design conversacional.' }}">
+  {% if cover %}<meta name="twitter:image" content="https://pqel.danielsouza.com/assets/capas/{{ cover }}">{% endif %}
+
   <link rel="stylesheet" href="/styles.css">
   <script src="/catalog.js"></script>
 </head>
